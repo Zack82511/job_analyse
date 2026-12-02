@@ -1,0 +1,54 @@
+task_id,job,task,zack,ai,gap
+11279,Correspondence Clerks,Route correspondence to other departments for reply.,3,1,2
+11337,Postal Service Clerks,Feed mail into postage canceling devices or hand stamp mail to cancel postage.,3,1,2
+5159,Proofreaders and Copy Markers,"Mark copy to indicate and correct errors in type, arrangement, grammar, punctuation, or spelling, using standard printers' marks.",3,1,2
+20274,Cargo and Freight Agents,"Prepare manifests showing numbers of airplane passengers and baggage, mail, and freight weights, transmitting data to destinations.",3,1,2
+843,"Office Clerks, General","Prepare meeting agendas, attend meetings, and record and transcribe minutes.",1,2,1
+4732,New Accounts Clerks,Duplicate records for distribution to branch offices.,2,1,1
+2634,"Interviewers, Except Eligibility and Loan",Identify and report problems in obtaining valid data.,1,2,1
+2690,"Human Resources Assistants, Except Payroll and Timekeeping",Process and review employment applications to evaluate qualifications or eligibility of applicants.,1,2,1
+2697,"Human Resources Assistants, Except Payroll and Timekeeping",Compile and prepare reports and documents pertaining to personnel activities.,2,1,1
+2709,Public Safety Telecommunicators,"Scan status charts and computer screens, and contact emergency response field units to determine emergency units available for dispatch.",3,2,1
+2710,Public Safety Telecommunicators,"Relay information and messages to and from emergency sites, to law enforcement agencies, and to all other individuals or groups requiring notification.",3,2,1
+2721,Public Safety Telecommunicators,"Test and adjust communication and alarm systems, and report malfunctions to maintenance units.",3,2,1
+2791,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs.,3,2,1
+2793,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Locate and attach appropriate files to incoming correspondence requiring replies.,2,1,1
+2825,Desktop Publishers,Study layout or other design instructions to determine work to be done and sequence of operations.,2,1,1
+9743,"Eligibility Interviewers, Government Programs",Provide social workers with pertinent information gathered during applicant interviews.,2,1,1
+9730,First-Line Supervisors of Office and Administrative Support Workers,"Coordinate or perform activities associated with shipping, receiving, distribution, or transportation.",3,2,1
+5162,Proofreaders and Copy Markers,Consult reference books or secure aid of readers to check references with rules of grammar and composition.,2,1,1
+2573,Tellers,Issue checks to bond owners in settlement of transactions.,2,1,1
+7014,Couriers and Messengers,Plan and follow the most efficient routes for delivering goods.,3,2,1
+7021,Couriers and Messengers,Use telephone to deliver verbal messages.,3,2,1
+746,Receptionists and Information Clerks,"Perform administrative support tasks, such as proofreading, transcribing handwritten information, or operating calculators or computers to work with pay records, invoices, balance sheets, or other documents.",2,1,1
+753,Receptionists and Information Clerks,"Provide information about establishment, such as location of departments or offices, employees within the organization, or services provided.",2,1,1
+8206,Cargo and Freight Agents,"Attach address labels, identification codes, and shipping instructions to containers.",3,2,1
+8214,"Postal Service Mail Sorters, Processors, and Processing Machine Operators","Bundle, label, and route sorted mail to designated areas, depending on destinations and according to established procedures and deadlines.",3,2,1
+833,"Office Clerks, General","Open, sort, and route incoming mail, answer correspondence, and prepare outgoing mail.",3,2,1
+2609,File Clerks,Retrieve documents stored in microfilm or microfiche and place them in viewers for reading.,3,2,1
+2507,"Bookkeeping, Accounting, and Auditing Clerks","Compile budget data and documents, based on estimated revenues and expenses and previous budgets.",1,2,1
+2569,Tellers,"Carry out special services for customers, such as ordering bank cards and checks.",2,1,1
+20429,"Switchboard Operators, Including Answering Service","Perform administrative tasks, such as accepting orders, scheduling appointments or meeting rooms, or sending and receiving faxes.",2,1,1
+11313,"Meter Readers, Utilities","Inspect meters for unauthorized connections, defects, and damage, such as broken seals.",3,2,1
+11321,Postal Service Clerks,"Keep money drawers in order, and record and balance daily transactions.",3,2,1
+11325,Postal Service Clerks,"Sell and collect payment for products such as stamps, prepaid mail envelopes, and money orders.",3,2,1
+11345,Postal Service Mail Carriers,Turn in money and receipts collected along mail routes.,3,2,1
+11369,"Production, Planning, and Expediting Clerks","Calculate figures, such as required amounts of labor or materials, manufacturing costs, or wages, using pricing schedules, adding machines, calculators, or computers.",2,1,1
+11374,"Production, Planning, and Expediting Clerks","Maintain files, such as maintenance records, bills of lading, or cost reports.",2,1,1
+13258,Telephone Operators,"Keep records of calls placed and received, and of related toll charges.",2,1,1
+13272,"Mail Clerks and Mail Machine Operators, Except Postal Service","Start machines that automatically feed plates, stencils, or tapes through mechanisms, and observe machine operations to detect any malfunctions.",3,2,1
+13282,"Mail Clerks and Mail Machine Operators, Except Postal Service","Accept and check containers of mail or parcels from large volume mailers, couriers, and contractors.",3,2,1
+13293,"Office Machine Operators, Except Computer","Set up and adjust machines, regulating factors such as speed, ink flow, focus, and number of copies.",3,2,1
+20431,"Switchboard Operators, Including Answering Service","Greet visitors, log them in and out of the facility, assign them security badges, and contact employee escorts.",3,2,1
+11296,Loan Interviewers and Clerks,"Record applications for loan and credit, loan information, and disbursements of funds, using computers.",2,1,1
+20623,Brokerage Clerks,"Perform clerical tasks, such as answering phones or distributing mail.",3,2,1
+23238,Billing and Posting Clerks,Verify accuracy of billing data and revise any errors.,1,2,1
+23251,Billing and Posting Clerks,Compare previously prepared bank statements with canceled checks and reconcile discrepancies.,2,1,1
+23256,Billing and Posting Clerks,"Track accumulated hours and dollar amounts charged to each client job to calculate client fees for professional services, such as legal or accounting services.",2,1,1
+23296,"Court, Municipal, and License Clerks",Prepare dockets or calendars of cases to be called.,2,1,1
+23303,"Credit Authorizers, Checkers, and Clerks","Receive charge slips or credit applications by mail, or receive information from salespeople or merchants by telephone.",2,1,1
+23326,Insurance Claims and Policy Processing Clerks,"Transcribe data to worksheets, and enter data into computer for use in preparing documents and adjusting accounts.",2,1,1
+2473,Bill and Account Collectors,"Locate and monitor overdue accounts, using computers and a variety of automated systems.",2,1,1
+2478,Bill and Account Collectors,"Persuade customers to pay amounts due on credit accounts, damage claims, or nonpayable checks, or to return merchandise.",3,2,1
+2493,"Bookkeeping, Accounting, and Auditing Clerks",Code documents according to company procedures.,2,1,1
+9799,Statistical Assistants,"Check survey responses for errors, such as the use of pens instead of pencils, and set aside response forms that cannot be used.",2,1,1

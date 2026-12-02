@@ -1,0 +1,511 @@
+{
+  "meta": {
+    "source": "O*NET 31.0, task_statements.csv",
+    "filter": "O*NET-SOC_Code starts with 43",
+    "nb_tasks_available": 975,
+    "nb_tasks_sample": 100,
+    "random_state": 42
+  },
+  "tasks": [
+    {
+      "task_id": 2569,
+      "title": "Tellers",
+      "task": "Carry out special services for customers, such as ordering bank cards and checks."
+    },
+    {
+      "task_id": 2795,
+      "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "task": "Complete forms in accordance with company procedures."
+    },
+    {
+      "task_id": 2545,
+      "title": "Procurement Clerks",
+      "task": "Maintain knowledge of all organizational and governmental rules affecting purchases, and provide information about these rules to organization staff members and to vendors."
+    },
+    {
+      "task_id": 2690,
+      "title": "Human Resources Assistants, Except Payroll and Timekeeping",
+      "task": "Process and review employment applications to evaluate qualifications or eligibility of applicants."
+    },
+    {
+      "task_id": 18559,
+      "title": "Bill and Account Collectors",
+      "task": "Answer customer questions regarding problems with their accounts."
+    },
+    {
+      "task_id": 23315,
+      "title": "Insurance Claims and Policy Processing Clerks",
+      "task": "Post or attach information to claim file."
+    },
+    {
+      "task_id": 11338,
+      "title": "Postal Service Clerks",
+      "task": "Transport mail from one work station to another."
+    },
+    {
+      "task_id": 2721,
+      "title": "Public Safety Telecommunicators",
+      "task": "Test and adjust communication and alarm systems, and report malfunctions to maintenance units."
+    },
+    {
+      "task_id": 778,
+      "title": "Medical Secretaries and Administrative Assistants",
+      "task": "Receive and route messages or documents, such as laboratory results, to appropriate staff."
+    },
+    {
+      "task_id": 2522,
+      "title": "Payroll and Timekeeping Clerks",
+      "task": "Keep informed about changes in tax and deduction laws that apply to the payroll process."
+    },
+    {
+      "task_id": 843,
+      "title": "Office Clerks, General",
+      "task": "Prepare meeting agendas, attend meetings, and record and transcribe minutes."
+    },
+    {
+      "task_id": 2478,
+      "title": "Bill and Account Collectors",
+      "task": "Persuade customers to pay amounts due on credit accounts, damage claims, or nonpayable checks, or to return merchandise."
+    },
+    {
+      "task_id": 8208,
+      "title": "Cargo and Freight Agents",
+      "task": "Route received goods to first available flight or to appropriate storage areas or departments, using forklifts, hand trucks, or other equipment."
+    },
+    {
+      "task_id": 11279,
+      "title": "Correspondence Clerks",
+      "task": "Route correspondence to other departments for reply."
+    },
+    {
+      "task_id": 762,
+      "title": "Receptionists and Information Clerks",
+      "task": "Perform duties, such as taking care of plants or straightening magazines to maintain lobby or reception area."
+    },
+    {
+      "task_id": 13293,
+      "title": "Office Machine Operators, Except Computer",
+      "task": "Set up and adjust machines, regulating factors such as speed, ink flow, focus, and number of copies."
+    },
+    {
+      "task_id": 23238,
+      "title": "Billing and Posting Clerks",
+      "task": "Verify accuracy of billing data and revise any errors."
+    },
+    {
+      "task_id": 7014,
+      "title": "Couriers and Messengers",
+      "task": "Plan and follow the most efficient routes for delivering goods."
+    },
+    {
+      "task_id": 13295,
+      "title": "Office Machine Operators, Except Computer",
+      "task": "Load machines with materials such as blank paper or film."
+    },
+    {
+      "task_id": 2579,
+      "title": "Customer Service Representatives",
+      "task": "Resolve customers' service or billing complaints by performing activities such as exchanging merchandise, refunding money, or adjusting bills."
+    },
+    {
+      "task_id": 23245,
+      "title": "Billing and Posting Clerks",
+      "task": "Review documents, such as purchase orders, sales tickets, charge slips, or hospital records, to compute fees or charges due."
+    },
+    {
+      "task_id": 23251,
+      "title": "Billing and Posting Clerks",
+      "task": "Compare previously prepared bank statements with canceled checks and reconcile discrepancies."
+    },
+    {
+      "task_id": 11337,
+      "title": "Postal Service Clerks",
+      "task": "Feed mail into postage canceling devices or hand stamp mail to cancel postage."
+    },
+    {
+      "task_id": 9735,
+      "title": "Eligibility Interviewers, Government Programs",
+      "task": "Initiate procedures to grant, modify, deny, or terminate assistance, or refer applicants to other agencies for assistance."
+    },
+    {
+      "task_id": 4724,
+      "title": "New Accounts Clerks",
+      "task": "Refer customers to appropriate bank personnel to meet their financial needs."
+    },
+    {
+      "task_id": 11313,
+      "title": "Meter Readers, Utilities",
+      "task": "Inspect meters for unauthorized connections, defects, and damage, such as broken seals."
+    },
+    {
+      "task_id": 2634,
+      "title": "Interviewers, Except Eligibility and Loan",
+      "task": "Identify and report problems in obtaining valid data."
+    },
+    {
+      "task_id": 2825,
+      "title": "Desktop Publishers",
+      "task": "Study layout or other design instructions to determine work to be done and sequence of operations."
+    },
+    {
+      "task_id": 4728,
+      "title": "New Accounts Clerks",
+      "task": "Collect and record customer deposits and fees and issue receipts, using computers."
+    },
+    {
+      "task_id": 23312,
+      "title": "Credit Authorizers, Checkers, and Clerks",
+      "task": "Review individual or commercial customer files to identify and select delinquent accounts for collection."
+    },
+    {
+      "task_id": 9730,
+      "title": "First-Line Supervisors of Office and Administrative Support Workers",
+      "task": "Coordinate or perform activities associated with shipping, receiving, distribution, or transportation."
+    },
+    {
+      "task_id": 20431,
+      "title": "Switchboard Operators, Including Answering Service",
+      "task": "Greet visitors, log them in and out of the facility, assign them security badges, and contact employee escorts."
+    },
+    {
+      "task_id": 2698,
+      "title": "Human Resources Assistants, Except Payroll and Timekeeping",
+      "task": "Inform job applicants of their acceptance or rejection of employment."
+    },
+    {
+      "task_id": 23278,
+      "title": "Court, Municipal, and License Clerks",
+      "task": "Record case dispositions, court orders, or arrangements made for payment of court fees."
+    },
+    {
+      "task_id": 2799,
+      "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "task": "Learn to operate new office technologies as they are developed and implemented."
+    },
+    {
+      "task_id": 8192,
+      "title": "Cargo and Freight Agents",
+      "task": "Determine method of shipment and prepare bills of lading, invoices, and other shipping documents."
+    },
+    {
+      "task_id": 9795,
+      "title": "Statistical Assistants",
+      "task": "File data and related information, and maintain and update databases."
+    },
+    {
+      "task_id": 23326,
+      "title": "Insurance Claims and Policy Processing Clerks",
+      "task": "Transcribe data to worksheets, and enter data into computer for use in preparing documents and adjusting accounts."
+    },
+    {
+      "task_id": 17699,
+      "title": "Freight Forwarders",
+      "task": "Verify adherence of documentation to customs, insurance, or regulatory requirements."
+    },
+    {
+      "task_id": 4732,
+      "title": "New Accounts Clerks",
+      "task": "Duplicate records for distribution to branch offices."
+    },
+    {
+      "task_id": 2591,
+      "title": "Customer Service Representatives",
+      "task": "Recommend improvements in products, packaging, shipping, service, or billing methods and procedures to prevent future problems."
+    },
+    {
+      "task_id": 2585,
+      "title": "Customer Service Representatives",
+      "task": "Obtain and examine all relevant information to assess validity of complaints and to determine possible causes, such as extreme weather conditions that could increase utility bills."
+    },
+    {
+      "task_id": 23301,
+      "title": "Credit Authorizers, Checkers, and Clerks",
+      "task": "Evaluate customers' computerized credit records and payment histories to decide whether to approve new credit, based on predetermined standards."
+    },
+    {
+      "task_id": 2573,
+      "title": "Tellers",
+      "task": "Issue checks to bond owners in settlement of transactions."
+    },
+    {
+      "task_id": 11321,
+      "title": "Postal Service Clerks",
+      "task": "Keep money drawers in order, and record and balance daily transactions."
+    },
+    {
+      "task_id": 2791,
+      "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "task": "Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs."
+    },
+    {
+      "task_id": 20141,
+      "title": "New Accounts Clerks",
+      "task": "Process loan applications."
+    },
+    {
+      "task_id": 2507,
+      "title": "Bookkeeping, Accounting, and Auditing Clerks",
+      "task": "Compile budget data and documents, based on estimated revenues and expenses and previous budgets."
+    },
+    {
+      "task_id": 2710,
+      "title": "Public Safety Telecommunicators",
+      "task": "Relay information and messages to and from emergency sites, to law enforcement agencies, and to all other individuals or groups requiring notification."
+    },
+    {
+      "task_id": 11374,
+      "title": "Production, Planning, and Expediting Clerks",
+      "task": "Maintain files, such as maintenance records, bills of lading, or cost reports."
+    },
+    {
+      "task_id": 13301,
+      "title": "Office Machine Operators, Except Computer",
+      "task": "Deliver completed work."
+    },
+    {
+      "task_id": 2709,
+      "title": "Public Safety Telecommunicators",
+      "task": "Scan status charts and computer screens, and contact emergency response field units to determine emergency units available for dispatch."
+    },
+    {
+      "task_id": 20429,
+      "title": "Switchboard Operators, Including Answering Service",
+      "task": "Perform administrative tasks, such as accepting orders, scheduling appointments or meeting rooms, or sending and receiving faxes."
+    },
+    {
+      "task_id": 2793,
+      "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "task": "Locate and attach appropriate files to incoming correspondence requiring replies."
+    },
+    {
+      "task_id": 9743,
+      "title": "Eligibility Interviewers, Government Programs",
+      "task": "Provide social workers with pertinent information gathered during applicant interviews."
+    },
+    {
+      "task_id": 9746,
+      "title": "Eligibility Interviewers, Government Programs",
+      "task": "Provide applicants with assistance in completing application forms, such as those for job referrals or unemployment compensation claims."
+    },
+    {
+      "task_id": 9745,
+      "title": "Eligibility Interviewers, Government Programs",
+      "task": "Monitor the payments of benefits throughout the duration of a claim."
+    },
+    {
+      "task_id": 13258,
+      "title": "Telephone Operators",
+      "task": "Keep records of calls placed and received, and of related toll charges."
+    },
+    {
+      "task_id": 8206,
+      "title": "Cargo and Freight Agents",
+      "task": "Attach address labels, identification codes, and shipping instructions to containers."
+    },
+    {
+      "task_id": 2581,
+      "title": "Customer Service Representatives",
+      "task": "Contact customers to respond to inquiries or to notify them of claim investigation results or any planned adjustments."
+    },
+    {
+      "task_id": 23303,
+      "title": "Credit Authorizers, Checkers, and Clerks",
+      "task": "Receive charge slips or credit applications by mail, or receive information from salespeople or merchants by telephone."
+    },
+    {
+      "task_id": 2570,
+      "title": "Tellers",
+      "task": "Compute financial fees, interest, and service charges."
+    },
+    {
+      "task_id": 11369,
+      "title": "Production, Planning, and Expediting Clerks",
+      "task": "Calculate figures, such as required amounts of labor or materials, manufacturing costs, or wages, using pricing schedules, adding machines, calculators, or computers."
+    },
+    {
+      "task_id": 825,
+      "title": "Office Clerks, General",
+      "task": "Collect, count, and disburse money, do basic bookkeeping, and complete banking transactions."
+    },
+    {
+      "task_id": 7023,
+      "title": "Couriers and Messengers",
+      "task": "Perform general office or clerical work, such as filing materials, operating duplicating machines, or running errands."
+    },
+    {
+      "task_id": 11406,
+      "title": "Data Entry Keyers",
+      "task": "Maintain logs of activities and completed work."
+    },
+    {
+      "task_id": 11296,
+      "title": "Loan Interviewers and Clerks",
+      "task": "Record applications for loan and credit, loan information, and disbursements of funds, using computers."
+    },
+    {
+      "task_id": 2483,
+      "title": "Bill and Account Collectors",
+      "task": "Trace delinquent customers to new addresses by inquiring at post offices, telephone companies, credit bureaus, or through the questioning of neighbors."
+    },
+    {
+      "task_id": 4663,
+      "title": "Gambling Cage Workers",
+      "task": "Count funds and reconcile daily summaries of transactions to balance books."
+    },
+    {
+      "task_id": 5162,
+      "title": "Proofreaders and Copy Markers",
+      "task": "Consult reference books or secure aid of readers to check references with rules of grammar and composition."
+    },
+    {
+      "task_id": 17700,
+      "title": "Freight Forwarders",
+      "task": "Arrange for applicable duties, taxes, or paperwork for customs clearance."
+    },
+    {
+      "task_id": 11380,
+      "title": "Weighers, Measurers, Checkers, and Samplers, Recordkeeping",
+      "task": "Document quantity, quality, type, weight, test result data, and value of materials or products to maintain shipping, receiving, and production records and files."
+    },
+    {
+      "task_id": 11325,
+      "title": "Postal Service Clerks",
+      "task": "Sell and collect payment for products such as stamps, prepaid mail envelopes, and money orders."
+    },
+    {
+      "task_id": 7021,
+      "title": "Couriers and Messengers",
+      "task": "Use telephone to deliver verbal messages."
+    },
+    {
+      "task_id": 2603,
+      "title": "File Clerks",
+      "task": "Modify or improve filing systems or implement new filing systems."
+    },
+    {
+      "task_id": 2473,
+      "title": "Bill and Account Collectors",
+      "task": "Locate and monitor overdue accounts, using computers and a variety of automated systems."
+    },
+    {
+      "task_id": 5159,
+      "title": "Proofreaders and Copy Markers",
+      "task": "Mark copy to indicate and correct errors in type, arrangement, grammar, punctuation, or spelling, using standard printers' marks."
+    },
+    {
+      "task_id": 13282,
+      "title": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+      "task": "Accept and check containers of mail or parcels from large volume mailers, couriers, and contractors."
+    },
+    {
+      "task_id": 11345,
+      "title": "Postal Service Mail Carriers",
+      "task": "Turn in money and receipts collected along mail routes."
+    },
+    {
+      "task_id": 20623,
+      "title": "Brokerage Clerks",
+      "task": "Perform clerical tasks, such as answering phones or distributing mail."
+    },
+    {
+      "task_id": 746,
+      "title": "Receptionists and Information Clerks",
+      "task": "Perform administrative support tasks, such as proofreading, transcribing handwritten information, or operating calculators or computers to work with pay records, invoices, balance sheets, or other documents."
+    },
+    {
+      "task_id": 2625,
+      "title": "Hotel, Motel, and Resort Desk Clerks",
+      "task": "Deposit guests' valuables in hotel safes or safe-deposit boxes."
+    },
+    {
+      "task_id": 11318,
+      "title": "Meter Readers, Utilities",
+      "task": "Connect and disconnect utility services at specific locations."
+    },
+    {
+      "task_id": 753,
+      "title": "Receptionists and Information Clerks",
+      "task": "Provide information about establishment, such as location of departments or offices, employees within the organization, or services provided."
+    },
+    {
+      "task_id": 11407,
+      "title": "Data Entry Keyers",
+      "task": "Select materials needed to complete work assignments."
+    },
+    {
+      "task_id": 2697,
+      "title": "Human Resources Assistants, Except Payroll and Timekeeping",
+      "task": "Compile and prepare reports and documents pertaining to personnel activities."
+    },
+    {
+      "task_id": 8214,
+      "title": "Postal Service Mail Sorters, Processors, and Processing Machine Operators",
+      "task": "Bundle, label, and route sorted mail to designated areas, depending on destinations and according to established procedures and deadlines."
+    },
+    {
+      "task_id": 13272,
+      "title": "Mail Clerks and Mail Machine Operators, Except Postal Service",
+      "task": "Start machines that automatically feed plates, stencils, or tapes through mechanisms, and observe machine operations to detect any malfunctions."
+    },
+    {
+      "task_id": 23256,
+      "title": "Billing and Posting Clerks",
+      "task": "Track accumulated hours and dollar amounts charged to each client job to calculate client fees for professional services, such as legal or accounting services."
+    },
+    {
+      "task_id": 11292,
+      "title": "Loan Interviewers and Clerks",
+      "task": "Interview loan applicants to obtain personal and financial data and to assist in completing applications."
+    },
+    {
+      "task_id": 20274,
+      "title": "Cargo and Freight Agents",
+      "task": "Prepare manifests showing numbers of airplane passengers and baggage, mail, and freight weights, transmitting data to destinations."
+    },
+    {
+      "task_id": 2609,
+      "title": "File Clerks",
+      "task": "Retrieve documents stored in microfilm or microfiche and place them in viewers for reading."
+    },
+    {
+      "task_id": 2493,
+      "title": "Bookkeeping, Accounting, and Auditing Clerks",
+      "task": "Code documents according to company procedures."
+    },
+    {
+      "task_id": 9799,
+      "title": "Statistical Assistants",
+      "task": "Check survey responses for errors, such as the use of pens instead of pencils, and set aside response forms that cannot be used."
+    },
+    {
+      "task_id": 23296,
+      "title": "Court, Municipal, and License Clerks",
+      "task": "Prepare dockets or calendars of cases to be called."
+    },
+    {
+      "task_id": 20285,
+      "title": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+      "task": "Perform payroll functions, such as maintaining timekeeping information and processing and submitting payroll."
+    },
+    {
+      "task_id": 18567,
+      "title": "Hotel, Motel, and Resort Desk Clerks",
+      "task": "Answer inquiries pertaining to hotel services, guest registration, and travel directions, or make recommendations regarding shopping, dining, or entertainment."
+    },
+    {
+      "task_id": 2593,
+      "title": "File Clerks",
+      "task": "Add new material to file records or create new records as necessary."
+    },
+    {
+      "task_id": 20275,
+      "title": "Cargo and Freight Agents",
+      "task": "Contact vendors or claims adjustment departments to resolve shipment problems or contact service depots to arrange for repairs."
+    },
+    {
+      "task_id": 833,
+      "title": "Office Clerks, General",
+      "task": "Open, sort, and route incoming mail, answer correspondence, and prepare outgoing mail."
+    }
+  ]
+}
